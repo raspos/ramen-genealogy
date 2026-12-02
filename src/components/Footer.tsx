@@ -15,7 +15,7 @@ export function Footer({ onOpenMethodology }: FooterProps) {
               K-RAMEN ARCHIVE
             </span>
             <a
-              href="https://raspos.github.io/databrew/"
+              href="https://databrew.co.kr/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[11px] text-rose-800 hover:text-stone-950 font-black underline underline-offset-2 ml-1"
@@ -60,7 +60,7 @@ export function Footer({ onOpenMethodology }: FooterProps) {
         <div className="flex items-center gap-1.5 flex-wrap">
           <span>©</span>
           <a
-            href="https://raspos.github.io/databrew/"
+            href="https://databrew.co.kr/"
             target="_blank"
             rel="noopener noreferrer"
             className="font-black text-stone-800 hover:text-rose-700 underline underline-offset-2 transition-colors"
